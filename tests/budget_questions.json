@@ -1,0 +1,173 @@
+{
+ "about": "Labelled questions on the synthetic budget. The test computes the expected amount from the CSV in plain Python. 'refuse' means the reader must decline.",
+ "questions": [
+  {
+   "q": "How much was budgeted for Police in 2025?",
+   "type": "total",
+   "where": {
+    "Department": "Police",
+    "Fiscal Year": "2025"
+   },
+   "measure": "Budgeted"
+  },
+  {
+   "q": "What did we spend on Snow Removal in 2024?",
+   "type": "total",
+   "where": {
+    "Program": "Snow Removal",
+    "Fiscal Year": "2024"
+   },
+   "measure": "Actual"
+  },
+  {
+   "q": "Total spending on salaries in FY2023",
+   "type": "total",
+   "where": {
+    "Category": "Salaries",
+    "Fiscal Year": "2023"
+   },
+   "measure": "Actual"
+  },
+  {
+   "q": "library budget 2026",
+   "type": "total",
+   "where": {
+    "Department": "Library",
+    "Fiscal Year": "2026"
+   },
+   "measure": "Budgeted"
+  },
+  {
+   "q": "How much was spent on salaries in the Police department in 2025?",
+   "type": "total",
+   "where": {
+    "Department": "Police",
+    "Category": "Salaries",
+    "Fiscal Year": "2025"
+   },
+   "measure": "Actual"
+  },
+  {
+   "q": "How much property tax revenue was collected in 2024?",
+   "type": "total",
+   "where": {
+    "Category": "Property Tax",
+    "Fiscal Year": "2024"
+   },
+   "measure": "Actual",
+   "kind": "Revenue"
+  },
+  {
+   "q": "What is the total budget for 2026?",
+   "type": "total",
+   "where": {
+    "Fiscal Year": "2026"
+   },
+   "measure": "Budgeted"
+  },
+  {
+   "q": "Which department has the largest budget in 2026?",
+   "type": "first",
+   "group": "Department",
+   "where": {
+    "Fiscal Year": "2026"
+   },
+   "measure": "Budgeted",
+   "order": "max"
+  },
+  {
+   "q": "Which program cost the least in 2024?",
+   "type": "first",
+   "group": "Program",
+   "where": {
+    "Fiscal Year": "2024"
+   },
+   "measure": "Budgeted",
+   "order": "min"
+  },
+  {
+   "q": "Top 3 departments by spending in 2025",
+   "type": "first",
+   "group": "Department",
+   "where": {
+    "Fiscal Year": "2025"
+   },
+   "measure": "Actual",
+   "order": "max"
+  },
+  {
+   "q": "Which department overspent the most in 2024?",
+   "type": "variance",
+   "group": "Department",
+   "where": {
+    "Fiscal Year": "2024"
+   }
+  },
+  {
+   "q": "How did the Housing budget change from 2023 to 2026?",
+   "type": "change",
+   "where": {
+    "Department": "Housing"
+   },
+   "years": [
+    "2023",
+    "2026"
+   ],
+   "measure": "Budgeted"
+  },
+  {
+   "q": "Compare Public Works spending in 2023 and 2025",
+   "type": "change",
+   "where": {
+    "Department": "Public Works"
+   },
+   "years": [
+    "2023",
+    "2025"
+   ],
+   "measure": "Actual"
+  },
+  {
+   "q": "How much do the cops cost in 2025?",
+   "type": "total",
+   "where": {
+    "Department": "Police",
+    "Fiscal Year": "2025"
+   },
+   "measure": "Budgeted"
+  },
+  {
+   "q": "How much was spent on fixing roads in 2025?",
+   "type": "total",
+   "where": {
+    "Program": "Road Repair",
+    "Fiscal Year": "2025"
+   },
+   "measure": "Actual"
+  },
+  {
+   "q": "What share of the 2026 budget goes to Police?",
+   "type": "refuse"
+  },
+  {
+   "q": "How much was spent on ferrets in 2025?",
+   "type": "refuse"
+  },
+  {
+   "q": "How much was budgeted for Police in 2019?",
+   "type": "refuse"
+  },
+  {
+   "q": "Why did the Library budget go up?",
+   "type": "refuse"
+  },
+  {
+   "q": "What is the average salary of a librarian?",
+   "type": "refuse"
+  },
+  {
+   "q": "How much was not spent on Police in 2025?",
+   "type": "refuse"
+  }
+ ]
+}
