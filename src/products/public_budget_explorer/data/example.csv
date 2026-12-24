@@ -1,0 +1,165 @@
+Fiscal Year,Department,Program,Category,Type,Budgeted,Actual
+2023,Police,Patrol,Salaries,Expense,785000,829228
+2023,Police,Patrol,Supplies and Contracts,Expense,1978000,2003919
+2023,Police,Investigations,Salaries,Expense,1131000,1103020
+2023,Police,Investigations,Supplies and Contracts,Expense,1539000,1592377
+2023,Police,Crime Prevention,Salaries,Expense,5158000,5160332
+2023,Police,Crime Prevention,Supplies and Contracts,Expense,1652000,1562866
+2023,Fire and Rescue,Emergency Response,Salaries,Expense,2118000,2252756
+2023,Fire and Rescue,Emergency Response,Supplies and Contracts,Expense,789000,830348
+2023,Fire and Rescue,Fire Prevention,Salaries,Expense,4625000,4508161
+2023,Fire and Rescue,Fire Prevention,Supplies and Contracts,Expense,2021000,1904967
+2023,Parks and Recreation,Parks Maintenance,Salaries,Expense,4116000,4106447
+2023,Parks and Recreation,Parks Maintenance,Supplies and Contracts,Expense,1202000,1204680
+2023,Parks and Recreation,Youth Sports,Salaries,Expense,2558000,2426823
+2023,Parks and Recreation,Youth Sports,Supplies and Contracts,Expense,894000,906402
+2023,Parks and Recreation,Swimming Pools,Salaries,Expense,4479000,4282632
+2023,Parks and Recreation,Swimming Pools,Supplies and Contracts,Expense,947000,1019792
+2023,Library,Branch Libraries,Salaries,Expense,3534000,3671963
+2023,Library,Branch Libraries,Supplies and Contracts,Expense,1365000,1355158
+2023,Public Works,Road Repair,Salaries,Expense,1657000,1680645
+2023,Public Works,Road Repair,Supplies and Contracts,Expense,1573000,1471278
+2023,Public Works,Snow Removal,Salaries,Expense,3716000,3567387
+2023,Public Works,Snow Removal,Supplies and Contracts,Expense,1779000,1796119
+2023,Public Works,Street Lighting,Salaries,Expense,598000,592520
+2023,Public Works,Street Lighting,Supplies and Contracts,Expense,578000,555626
+2023,Housing,Homelessness Support,Salaries,Expense,3394000,3282538
+2023,Housing,Homelessness Support,Supplies and Contracts,Expense,1639000,1691630
+2023,Housing,Rental Inspections,Salaries,Expense,1442000,1437410
+2023,Housing,Rental Inspections,Supplies and Contracts,Expense,1698000,1581749
+2023,Public Health,Community Clinics,Salaries,Expense,2840000,2879058
+2023,Public Health,Community Clinics,Supplies and Contracts,Expense,729000,705787
+2023,Public Health,Food Safety,Salaries,Expense,5131000,5266330
+2023,Public Health,Food Safety,Supplies and Contracts,Expense,307000,291105
+2023,Administration,Finance Office,Salaries,Expense,5538000,5876153
+2023,Administration,Finance Office,Supplies and Contracts,Expense,703000,708017
+2023,Administration,Information Technology,Salaries,Expense,2455000,2364627
+2023,Administration,Information Technology,Supplies and Contracts,Expense,528000,528728
+2023,Finance,General Revenue,Property Tax,Revenue,61000000,62636288
+2023,Finance,General Revenue,Sales Tax,Revenue,24000000,23574932
+2023,Finance,General Revenue,State Grants,Revenue,11000000,10950727
+2023,Finance,General Revenue,Fees and Permits,Revenue,5200000,5157118
+2024,Police,Patrol,Salaries,Expense,762000,757379
+2024,Police,Patrol,Supplies and Contracts,Expense,2064000,2041600
+2024,Police,Investigations,Salaries,Expense,1280000,1252874
+2024,Police,Investigations,Supplies and Contracts,Expense,1474000,1536675
+2024,Police,Crime Prevention,Salaries,Expense,5256000,4907850
+2024,Police,Crime Prevention,Supplies and Contracts,Expense,1781000,1850275
+2024,Fire and Rescue,Emergency Response,Salaries,Expense,2169000,2283873
+2024,Fire and Rescue,Emergency Response,Supplies and Contracts,Expense,787000,831126
+2024,Fire and Rescue,Fire Prevention,Salaries,Expense,4465000,4727772
+2024,Fire and Rescue,Fire Prevention,Supplies and Contracts,Expense,2412000,2443674
+2024,Parks and Recreation,Parks Maintenance,Salaries,Expense,4181000,4349212
+2024,Parks and Recreation,Parks Maintenance,Supplies and Contracts,Expense,1304000,1311567
+2024,Parks and Recreation,Youth Sports,Salaries,Expense,2336000,2297112
+2024,Parks and Recreation,Youth Sports,Supplies and Contracts,Expense,994000,926494
+2024,Parks and Recreation,Swimming Pools,Salaries,Expense,4501000,4804664
+2024,Parks and Recreation,Swimming Pools,Supplies and Contracts,Expense,1054000,1021395
+2024,Library,Branch Libraries,Salaries,Expense,3175000,3224905
+2024,Library,Branch Libraries,Supplies and Contracts,Expense,1468000,1428293
+2024,Library,Digital Lending,Salaries,Expense,4100000,4422934
+2024,Library,Digital Lending,Supplies and Contracts,Expense,185000,187101
+2024,Public Works,Road Repair,Salaries,Expense,1477000,1478701
+2024,Public Works,Road Repair,Supplies and Contracts,Expense,1398000,1502248
+2024,Public Works,Snow Removal,Salaries,Expense,3725000,3800046
+2024,Public Works,Snow Removal,Supplies and Contracts,Expense,1950000,1825284
+2024,Public Works,Street Lighting,Salaries,Expense,628000,649872
+2024,Public Works,Street Lighting,Supplies and Contracts,Expense,521000,556013
+2024,Housing,Homelessness Support,Salaries,Expense,3608000,3891307
+2024,Housing,Homelessness Support,Supplies and Contracts,Expense,1503000,1604233
+2024,Housing,Rental Inspections,Salaries,Expense,1545000,1495770
+2024,Housing,Rental Inspections,Supplies and Contracts,Expense,1531000,1579200
+2024,Public Health,Community Clinics,Salaries,Expense,2446000,2475713
+2024,Public Health,Community Clinics,Supplies and Contracts,Expense,797000,788604
+2024,Public Health,Food Safety,Salaries,Expense,5052000,5014432
+2024,Public Health,Food Safety,Supplies and Contracts,Expense,288000,270532
+2024,Administration,Finance Office,Salaries,Expense,6000000,6316712
+2024,Administration,Finance Office,Supplies and Contracts,Expense,844000,798099
+2024,Administration,Information Technology,Salaries,Expense,2330000,2452483
+2024,Administration,Information Technology,Supplies and Contracts,Expense,494000,516340
+2024,Finance,General Revenue,Property Tax,Revenue,62830000,64491926
+2024,Finance,General Revenue,Sales Tax,Revenue,24720000,25252604
+2024,Finance,General Revenue,State Grants,Revenue,11330000,11414506
+2024,Finance,General Revenue,Fees and Permits,Revenue,5356000,5429411
+2025,Police,Patrol,Salaries,Expense,946000,899781
+2025,Police,Patrol,Supplies and Contracts,Expense,2024000,2105138
+2025,Police,Investigations,Salaries,Expense,1188000,1241936
+2025,Police,Investigations,Supplies and Contracts,Expense,2021000,2099101
+2025,Police,Crime Prevention,Salaries,Expense,5668000,5886169
+2025,Police,Crime Prevention,Supplies and Contracts,Expense,2007000,1896148
+2025,Fire and Rescue,Emergency Response,Salaries,Expense,1791000,1878365
+2025,Fire and Rescue,Emergency Response,Supplies and Contracts,Expense,976000,1004084
+2025,Fire and Rescue,Fire Prevention,Salaries,Expense,4661000,4521524
+2025,Fire and Rescue,Fire Prevention,Supplies and Contracts,Expense,2615000,2708528
+2025,Parks and Recreation,Parks Maintenance,Salaries,Expense,5232000,5384080
+2025,Parks and Recreation,Parks Maintenance,Supplies and Contracts,Expense,1444000,1392865
+2025,Parks and Recreation,Youth Sports,Salaries,Expense,2902000,2740735
+2025,Parks and Recreation,Youth Sports,Supplies and Contracts,Expense,911000,908514
+2025,Parks and Recreation,Swimming Pools,Salaries,Expense,4764000,5140441
+2025,Parks and Recreation,Swimming Pools,Supplies and Contracts,Expense,1076000,1018034
+2025,Library,Branch Libraries,Salaries,Expense,3998000,4173751
+2025,Library,Branch Libraries,Supplies and Contracts,Expense,1653000,1769074
+2025,Library,Digital Lending,Salaries,Expense,4650000,4685571
+2025,Library,Digital Lending,Supplies and Contracts,Expense,195000,182960
+2025,Public Works,Road Repair,Salaries,Expense,1617000,1602811
+2025,Public Works,Road Repair,Supplies and Contracts,Expense,1775000,1667155
+2025,Public Works,Snow Removal,Salaries,Expense,3391000,3276007
+2025,Public Works,Snow Removal,Supplies and Contracts,Expense,1701000,1702551
+2025,Public Works,Street Lighting,Salaries,Expense,713000,698213
+2025,Public Works,Street Lighting,Supplies and Contracts,Expense,504000,470042
+2025,Housing,Homelessness Support,Salaries,Expense,3703000,3662619
+2025,Housing,Homelessness Support,Supplies and Contracts,Expense,2051000,1984019
+2025,Housing,Rental Inspections,Salaries,Expense,1760000,1719271
+2025,Housing,Rental Inspections,Supplies and Contracts,Expense,2089000,2234909
+2025,Public Health,Community Clinics,Salaries,Expense,2705000,2551890
+2025,Public Health,Community Clinics,Supplies and Contracts,Expense,792000,806143
+2025,Public Health,Food Safety,Salaries,Expense,5691000,5414708
+2025,Public Health,Food Safety,Supplies and Contracts,Expense,370000,363223
+2025,Administration,Finance Office,Salaries,Expense,5640000,5308643
+2025,Administration,Finance Office,Supplies and Contracts,Expense,635000,633303
+2025,Administration,Information Technology,Salaries,Expense,2178000,2126233
+2025,Administration,Information Technology,Supplies and Contracts,Expense,584000,609206
+2025,Finance,General Revenue,Property Tax,Revenue,64715000,64502902
+2025,Finance,General Revenue,Sales Tax,Revenue,25462000,25041114
+2025,Finance,General Revenue,State Grants,Revenue,11670000,11759201
+2025,Finance,General Revenue,Fees and Permits,Revenue,5517000,5478893
+2026,Police,Patrol,Salaries,Expense,1078000,
+2026,Police,Patrol,Supplies and Contracts,Expense,2522000,
+2026,Police,Investigations,Salaries,Expense,1466000,
+2026,Police,Investigations,Supplies and Contracts,Expense,1545000,
+2026,Fire and Rescue,Emergency Response,Salaries,Expense,2504000,
+2026,Fire and Rescue,Emergency Response,Supplies and Contracts,Expense,844000,
+2026,Fire and Rescue,Fire Prevention,Salaries,Expense,4279000,
+2026,Fire and Rescue,Fire Prevention,Supplies and Contracts,Expense,1836000,
+2026,Parks and Recreation,Parks Maintenance,Salaries,Expense,4509000,
+2026,Parks and Recreation,Parks Maintenance,Supplies and Contracts,Expense,1398000,
+2026,Parks and Recreation,Youth Sports,Salaries,Expense,2414000,
+2026,Parks and Recreation,Youth Sports,Supplies and Contracts,Expense,809000,
+2026,Parks and Recreation,Swimming Pools,Salaries,Expense,5058000,
+2026,Parks and Recreation,Swimming Pools,Supplies and Contracts,Expense,1065000,
+2026,Library,Branch Libraries,Salaries,Expense,4099000,
+2026,Library,Branch Libraries,Supplies and Contracts,Expense,1796000,
+2026,Library,Digital Lending,Salaries,Expense,3609000,
+2026,Library,Digital Lending,Supplies and Contracts,Expense,237000,
+2026,Public Works,Road Repair,Salaries,Expense,1561000,
+2026,Public Works,Road Repair,Supplies and Contracts,Expense,1880000,
+2026,Public Works,Snow Removal,Salaries,Expense,3398000,
+2026,Public Works,Snow Removal,Supplies and Contracts,Expense,2230000,
+2026,Public Works,Street Lighting,Salaries,Expense,565000,
+2026,Public Works,Street Lighting,Supplies and Contracts,Expense,619000,
+2026,Housing,Homelessness Support,Salaries,Expense,4180000,
+2026,Housing,Homelessness Support,Supplies and Contracts,Expense,2003000,
+2026,Housing,Rental Inspections,Salaries,Expense,1724000,
+2026,Housing,Rental Inspections,Supplies and Contracts,Expense,2205000,
+2026,Public Health,Community Clinics,Salaries,Expense,2752000,
+2026,Public Health,Community Clinics,Supplies and Contracts,Expense,682000,
+2026,Public Health,Food Safety,Salaries,Expense,6522000,
+2026,Public Health,Food Safety,Supplies and Contracts,Expense,349000,
+2026,Administration,Finance Office,Salaries,Expense,5516000,
+2026,Administration,Finance Office,Supplies and Contracts,Expense,997000,
+2026,Administration,Information Technology,Salaries,Expense,3130000,
+2026,Administration,Information Technology,Supplies and Contracts,Expense,636000,
+2026,Finance,General Revenue,Property Tax,Revenue,66656000,
+2026,Finance,General Revenue,Sales Tax,Revenue,26225000,
+2026,Finance,General Revenue,State Grants,Revenue,12020000,
+2026,Finance,General Revenue,Fees and Permits,Revenue,5682000,
