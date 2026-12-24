@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Public budget explorer</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="/static/style.css">
+<link rel="stylesheet" href="budget.css">
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<header>
+  <a class="home" href="/" aria-label="All products">◂</a><strong>Public budget explorer</strong>
+  <nav aria-label="Views"><a href="#overview">Overview</a><a href="#compare">Compare years</a><a href="#ask">Ask</a><a href="#lines">Lines</a><a href="#budgets">Budgets</a></nav>
+  <div class="who" id="who"></div>
+</header>
+<p id="message" role="status" aria-live="polite"></p>
+<main class="page wide">
+  <label id="picker" class="picker" hidden>Budget <select id="budget"></select></label>
+  <section id="overview-view" hidden>
+    <h1>Overview</h1>
+    <div id="tiles" class="tiles"></div>
+    <h2>Budgeted and actual spending by year</h2>
+    <div id="years-chart"></div>
+    <h2>Where the money goes</h2>
+    <form id="b-form" class="bar">
+      <label>Year <select name="year"></select></label>
+      <label>Show <select name="group"><option value="department">Departments</option><option value="program">Programs</option><option value="category">Categories</option></select></label>
+      <label>Type <select name="kind"><option value="expense">Expense</option><option value="revenue">Revenue</option></select></label>
+      <label>Amount <select name="measure"><option value="budgeted">Budgeted</option><option value="actual">Actual</option></select></label>
+    </form>
+    <div id="breakdown"></div>
+  </section>
+  <section id="compare-view" hidden>
+    <h1>What changed</h1>
+    <form id="c-form" class="bar">
+      <label>From <select name="year_from"></select></label><label>To <select name="year_to"></select></label>
+      <label>Show <select name="group"><option value="department">Departments</option><option value="program">Programs</option><option value="category">Categories</option></select></label>
+      <label>Inside <select name="department"></select></label>
+      <label>Type <select name="kind"><option value="expense">Expense</option><option value="revenue">Revenue</option></select></label>
+      <label>Amount <select name="measure"><option value="budgeted">Budgeted</option><option value="actual">Actual</option></select></label>
+    </form>
+    <div id="comparison"></div>
+  </section>
+  <section id="ask-view" hidden>
+    <h1>Ask about this budget</h1>
+    <form id="ask-form">
+      <label class="hide" for="question">Your question</label>
+      <div class="ask"><input id="question" maxlength="500" minlength="3" required placeholder="Which department was over budget in 2025?"><button class="main">Ask</button></div>
+      <label class="check"><input type="checkbox" id="use-ai"> Let the AI read the question. It sends your question and the names of departments, programs and categories to Anthropic, not the amounts.</label>
+    </form>
+    <div id="suggestions" class="row"></div>
+    <section id="answer" tabindex="-1" aria-live="polite" aria-label="Answer"></section>
+    <h2>Earlier questions</h2>
+    <ul id="history" class="history"></ul>
+    <button id="h-more" type="button" class="link" hidden>Show older</button>
+  </section>
+  <section id="lines-view" hidden>
+    <h1>Budget lines</h1>
+    <form id="l-form" class="bar"><label>Year <select name="year"></select></label><label>Department <select name="department"></select></label><label>Search <input name="search" type="search" maxlength="100"></label></form>
+    <div id="lines"></div>
+    <button id="l-more" type="button" hidden>Show more</button>
+  </section>
+  <section id="budgets-view" hidden>
+    <h1>Budgets</h1>
+    <ul id="budgets" class="sets"></ul>
+    <button id="older" type="button" class="link" hidden>Show older</button>
+    <h2>Add a budget</h2>
+    <p>A CSV of up to 5 MB. It needs a department column, and a fiscal year column with budgeted or actual amounts, or one column per year such as “2025 Budget”. Everyone in your organization can see it.</p>
+    <form id="upload" class="stack">
+      <label>CSV file <input name="file" type="file" accept=".csv,text/csv" required></label>
+      <label>Name, if you want <input name="name" maxlength="120"></label>
+      <label>Currency <select name="currency"></select></label>
+      <div class="row"><button class="main">Load file</button><button id="example" type="button">Load an invented example</button></div>
+    </form>
+  </section>
+</main>
+<div id="tip" role="presentation" hidden></div>
+</body>
+</html>

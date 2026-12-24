@@ -1,0 +1,12 @@
+:root{--a:#257de0;--b:#f47230;--down:#d8393b;--grid:#e3e8ed;--axis:#b6c0ca}
+.page.wide{max-width:1160px}.picker{display:flex;gap:8px;align-items:center;margin-bottom:18px;color:var(--soft)}.picker select{min-width:0;color:var(--ink)}
+h2{margin:30px 0 8px}.bar{display:flex;flex-wrap:wrap;gap:12px;margin:12px 0}.bar label{display:grid;gap:3px;color:var(--soft);font-size:.87rem}.bar select,.bar input{color:var(--ink);width:auto;max-width:220px;font-size:.95rem}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin:14px 0}.tiles div{border:1px solid var(--line);border-radius:6px;padding:12px 16px}.tiles strong{display:block;font-size:1.6rem}.tiles p{margin:0;color:var(--soft)}
+svg{display:block;width:100%;height:auto;overflow:visible}svg text{font-size:13px;fill:var(--ink)}svg .muted{fill:var(--soft)}.hit{fill:transparent}.mark:hover .fill{opacity:.8}
+.legend{display:flex;gap:18px;margin-bottom:8px;color:var(--soft)}.legend span::before{content:"";display:inline-block;width:12px;height:12px;border-radius:2px;margin-right:6px;background:var(--a)}.legend .actual::before{background:var(--b)}
+#tip{position:fixed;z-index:5;pointer-events:none;background:#191919;color:#fff;padding:7px 10px;border-radius:4px;font-size:.88rem;max-width:280px;white-space:pre-line}
+.num{text-align:right}th.num{padding-right:12px}details{margin:14px 0}summary{cursor:pointer}td{overflow-wrap:anywhere;min-width:70px}
+.ask{display:flex;gap:10px;margin:12px 0}.ask input{flex:1;min-width:0}.check{display:flex;gap:8px;align-items:start;color:var(--soft)}.check input{width:auto;margin-top:5px}
+#answer:not(:empty){border:1px solid var(--line);border-radius:6px;padding:14px 20px;margin-top:18px}.lead{font-size:1.25rem;margin:4px 0 12px;overflow-wrap:anywhere}.bad{color:var(--bad)}
+.history,.sets{list-style:none;padding:0}.history li{padding:5px 0;overflow-wrap:anywhere}.history button{text-align:left}.sets li{border-top:1px solid var(--line);padding:12px 0;overflow-wrap:anywhere}.sets p{margin:2px 0}
+@media(max-width:680px){header nav{order:3;width:100%;overflow-x:auto}header nav a{padding:10px 8px;white-space:nowrap}}
